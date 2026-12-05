@@ -1,12 +1,12 @@
 cask "bopomola" do
-  version "0.9.1"
-  sha256 "c36edf7a4814a2ccabf0daf7d10c3d1baaf9b5580c801c3cc6643dd249d7a494"
+  version "1.0.0"
+  sha256 "c8afaaad4bc5eeeee9a838e2d98792a55524b1d204573e1956b0a8b9baf444d9"
 
-  url "https://github.com/Nanako0129/BopoMola/releases/download/v#{version}/shanjie-#{version}.zip"
+  url "https://github.com/Nanako0129/BopoMola/releases/download/v#{version}/bopomola-#{version}.zip"
   name "善解輸入法"
   name "BopoMola"
   desc "Zhuyin input method that converts whole sentences on the device"
-  homepage "https://bopomola.nyanako.com/"
+  homepage "https://bopomola.dev/"
 
   # The input method updates itself with Sparkle (docs/spec/install-and-update.md §2.2, §3.7, §7.2–§7.4).
   # What a plain `brew upgrade` then does with this cask is to be measured;
