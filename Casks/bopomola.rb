@@ -1,6 +1,6 @@
 cask "bopomola" do
-  version "1.1.0"
-  sha256 "3bd65bbf742e1f820f14e3e1386e61ceef57b60c1dae7b03192cf30d6e2b4ff5"
+  version "1.2.0"
+  sha256 "9a5341bae5fc32338749e338c03ac7c18ce040623940ced69b2165992b2a2e60"
 
   url "https://github.com/Nanako0129/BopoMola/releases/download/v#{version}/bopomola-#{version}-macos.zip"
   name "善解輸入法"
@@ -14,7 +14,7 @@ cask "bopomola" do
   # `brew upgrade --cask nanako0129/tap/bopomola`.
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :sonoma
 
   # The cask installs for the current account only (~/Library/Input Methods). The installer
   # app's "This Mac" option puts it in /Library/Input Methods instead
