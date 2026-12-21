@@ -1,6 +1,6 @@
 cask "bopomola" do
-  version "1.3.0"
-  sha256 "3a97cf0603d8b354083487e2d104b5e2310eedd6d622afdd865797e1d1f3c8b2"
+  version "1.3.1"
+  sha256 "2bcdd97908cfc2c20611b02092861a1cc68461e81c2c5cfbe593eb8904a5e4ac"
 
   url "https://github.com/Nanako0129/BopoMola/releases/download/v#{version}/bopomola-#{version}-macos.zip"
   name "善解輸入法"
