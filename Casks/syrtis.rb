@@ -1,6 +1,6 @@
 cask "syrtis" do
-  version "3.1.0"
-  sha256 "f0f54e9ea235c456b3824af4614565b906772019f8fa8acf08fb82bce2d0efe3"
+  version "3.1.1"
+  sha256 "1e2d7bbffb3a3b1d1b6f5d2ad055f145789812d1989bb0ee0f07a7f95bf43173"
 
   url "https://github.com/Nanako0129/syrtis/releases/download/v#{version}/Syrtis.app.tar.gz"
   name "Syrtis"
